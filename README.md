@@ -9,7 +9,7 @@ Reversible toolset for **Abyssal Lapidary** (verified on v1.0.4, Unreal Engine 5
 ## Download
 
 - [Latest Release on GitHub](https://github.com/neoru-droid/abyssal-lapidary-mod-ru/releases/latest) - free Cheat Engine tables (`RU` / `EN`) and **Rich Start** starter save.
-- [Lapidary's Coffer in-game mod-menu (7-day Early Access on Boosty, opens free on day 8)](https://boosty.to/cd_tixo?utm_source=github&utm_campaign=abyssal-lapidary)
+- [Lapidary's Coffer in-game mod-menu (7-day Early Access on Boosty, opens free on day 8)](https://boosty.to/cd_tixo/posts/11b099b8-e99e-4d73-b879-61f951a77679)
 - [Game page, demo clip and SHA-256 checksums](https://neoru-droid.github.io/en/games/abyssal-lapidary/)
 
 ## Included Packages
@@ -43,7 +43,7 @@ Copy `RichStart_Neoru` into `%LOCALAPPDATA%\GCMC\Saved\SaveGames\` (your own sav
 ## Скачать
 
 - [Последний релиз на GitHub](https://github.com/neoru-droid/abyssal-lapidary-mod-ru/releases/latest) - бесплатная таблица `.CT` и стартовое сохранение «Богатый старт».
-- [Внутриигровое мод-меню «Саквояж огранщика» на Boosty (ранний доступ 7 дней, на 8-й день открывается свободно)](https://boosty.to/cd_tixo?utm_source=github&utm_campaign=abyssal-lapidary)
+- [Внутриигровое мод-меню «Саквояж огранщика» на Boosty (ранний доступ 7 дней, на 8-й день открывается свободно)](https://boosty.to/cd_tixo/posts/11b099b8-e99e-4d73-b879-61f951a77679)
 - [Страница игры, короткое демо и контрольные суммы SHA-256](https://neoru-droid.github.io/games/abyssal-lapidary/)
 
 ## Что внутри
