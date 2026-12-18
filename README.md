@@ -41,10 +41,9 @@ Copy `RichStart_Neoru` into `%LOCALAPPDATA%\GCMC\Saved\SaveGames\` (your own sav
 Собрал набор инструментов для **Abyssal Lapidary** (проверено на v1.0.4, Unreal Engine 5.7.4): чистую обратимую таблицу Cheat Engine (`RU` и `EN`), отдельное стартовое сохранение **«Богатый старт»** и внутриигровое мод-меню **«Саквояж огранщика»** (`F1` / `L3+R3`).
 
 ## Скачать
-
-- [Последний релиз на GitHub](https://github.com/neoru-droid/abyssal-lapidary-mod-ru/releases/latest) - бесплатная таблица `.CT` и стартовое сохранение «Богатый старт».
-- [Внутриигровое мод-меню «Саквояж огранщика» на Boosty (ранний доступ 7 дней, на 8-й день открывается свободно)](https://boosty.to/cd_tixo/posts/11b099b8-e99e-4d73-b879-61f951a77679)
-- [Страница игры, короткое демо и контрольные суммы SHA-256](https://neoru-droid.com/games/abyssal-lapidary/)
+- **[Скачать мод-меню v1.0.2 (ZIP)](https://github.com/neoru-droid/abyssal-lapidary-mod-ru/releases/download/v1.1/AbyssalLapidary-ModMenu-v1.0.2.zip)** · [Таблица .CT и другие файлы на GitHub Releases](https://github.com/neoru-droid/abyssal-lapidary-mod-ru/releases/latest)
+- **[Страница игры с видео-демо и установкой](https://neoru-droid.com/games/abyssal-lapidary/)** · **[Пост на Boosty](https://boosty.to/cd_tixo/posts/11b099b8-e99e-4d73-b879-61f951a77679)**
+- **Обновления и поддержка:** обновления под патчи и другие моды выходят на витрине, поддержать разработку можно добровольно на [Boosty](https://boosty.to/cd_tixo)
 
 ## Что внутри
 
